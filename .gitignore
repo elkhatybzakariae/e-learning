@@ -1,7 +1,6 @@
-
 .env
-.env.backup
-.env.production
+.env.*
+!.env.example
 .phpunit.result.cache
 Homestead.json
 Homestead.yaml
@@ -11,3 +10,8 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+/node_modules
+/vendor
+/public/build
+/public/hot
+/storage/*.key
